@@ -44,8 +44,3 @@
   <img src="https://raw.githubusercontent.com/Jerson-Valdez/Jerson-Valdez/output/github-contribution-grid-snake-dark.svg" alt="snake animation" width="100%" />
 </div>
 
----
-
-<div align="center">
-  <p>If you're interested! Let's build something amazing together.</p>
-</div>
